@@ -1,0 +1,85 @@
+.card {
+  position: relative;
+  background-color: #111118;
+  border: 1px solid #1e1e2a;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.card:hover {
+  border-color: rgba(255, 210, 79, 0.35);
+  transform: translateX(4px);
+}
+
+.card-accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, #ffd24f, #ff8c42);
+}
+
+.card-inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px 18px 24px;
+}
+
+.icon-box {
+  width: 44px;
+  height: 44px;
+  background-color: #1a1a24;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.product-icon {
+  font-size: 22px;
+}
+
+.card-body {
+  flex: 1;
+}
+
+.product-name {
+  margin: 0 0 5px;
+  font-size: 17px;
+  font-weight: normal;
+  color: #f0ede8;
+  letter-spacing: 0.2px;
+}
+
+.category-badge {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #6b6860;
+  border-left: 2px solid #2a2a38;
+  padding-left: 8px;
+}
+
+.price-block {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.rupee {
+  font-size: 13px;
+  color: #ffd24f;
+  font-family: sans-serif;
+}
+
+.price {
+  font-size: 20px;
+  color: #ffd24f;
+  font-weight: bold;
+  letter-spacing: -0.5px;
+}
